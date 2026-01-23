@@ -5,8 +5,7 @@ This repository contains a computational neuroscience project modeling the devel
 
 The project investigates how neural connectivity changes across developmental stages (specifically Postnatal days **P2**, **P10**, and **P21**) impact sleep architecture and bout durations.
 
-For detailed scientific context, parameters, and results, please refer to the associated research paper:
-* **[INSERT LINK TO DROPBOX OR PAPER HERE]**
+For detailed scientific context, parameters, and results, please refer to the associated research paper. 
 
 ## 📂 File Structure & Description
 
