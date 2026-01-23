@@ -34,6 +34,19 @@ This project uses two specific file formats to store results. If you are unfamil
 * **Purpose in this project:** These files store the **full raw simulation** data.
 * **Content:** Unlike CSVs which just list duration summaries, NPZ files contain the exact firing rate of every neuron at every millisecond of the simulation. This is necessary for plotting detailed activity traces (the "wiggly lines" in the time-series graphs).
 
+## 🔄 Workflow
+
+The general flow of using this repository is **Generate Data** → **Visualize Results**.
+
+1.  **Run the Simulation (Data Generation)**
+    * Choose a simulation script (e.g., `WC_P21.py`).
+    * **Check the save settings:** Scroll to the bottom of the file (under `# Usage`) to see what filename it will save to (e.g., `21simulation.npz` or a `.csv` file).
+    * Run the script. This will perform the calculations and save the file to your folder.
+
+2.  **Generate the Figure**
+    * Open the corresponding figure script (e.g., `WC_Figure3.py`).
+    * **Load your data:** Ensure the script is trying to load the filename you just created in Step 1.
+    * Run the figure script. It will read the data and display or save the graph.
 ---
 
 ## 🚀 Usage Instructions
