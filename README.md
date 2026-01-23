@@ -44,7 +44,7 @@ The general flow of using this repository is **Generate Data** → **Visualize R
     * Run the script. This will perform the calculations and save the file to your folder.
 
 2.  **Generate the Figure**
-    * Open the corresponding figure script (e.g., `WC_Figure3.py`).
+    * Open the corresponding figure script (e.g., `WC_Figure4.py`).
     * **Load your data:** Ensure the script is trying to load the filename you just created in Step 1.
     * Run the figure script. It will read the data and display or save the graph.
 ---
